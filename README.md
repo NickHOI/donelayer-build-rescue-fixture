@@ -1,5 +1,4 @@
-# DoneLayer Build Rescue Fixture
+# DoneLayer BUILD_RESCUE reputation-entry fixture
 
-This repository intentionally contains a failing test for DoneLayer Build Rescue verification.
-
-It is a minimal public fixture for repository materialization and later disposable-runner gates.
+This owner-controlled fixture has passing direct module tests but a broken public export surface.
+The protected build verifier proves whether the package entry point exposes the required API.
