@@ -1,5 +1,4 @@
-# DoneLayer Build Rescue Fixture
+# DoneLayer TEST_AND_FIX reputation-entry fixture
 
-This repository intentionally contains a failing test for DoneLayer Build Rescue verification.
-
-It is a minimal public fixture for repository materialization and later disposable-runner gates.
+This owner-controlled fixture contains a strict port parser with a real input-validation defect.
+The locked tests are the protected behavioral oracle for the bounded corpus-collection pilot.
