@@ -1,5 +1,4 @@
-# DoneLayer Build Rescue Fixture
+# Order State Transition Fixture
 
-This repository intentionally contains a failing test for DoneLayer Build Rescue verification.
-
-It is a minimal public fixture for repository materialization and later disposable-runner gates.
+This owner-controlled fixture contains an intentional regression in the
+payment-capture transition. The tests are the protected acceptance oracle.
