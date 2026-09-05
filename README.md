@@ -1,5 +1,4 @@
-# DoneLayer Build Rescue Fixture
+# Path Alias Build Fixture
 
-This repository intentionally contains a failing test for DoneLayer Build Rescue verification.
-
-It is a minimal public fixture for repository materialization and later disposable-runner gates.
+Intentionally broken Phase B Attempt 4 fixture. The build-time alias points to
+a missing directory. The verifier and runtime test are protected oracles.
