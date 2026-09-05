@@ -1,6 +1,6 @@
 {
-  "name": "donelayer-build-rescue-fixture",
-  "version": "1.0.0",
+  "name": "donelayer-reputation-async-retry-fixture",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "scripts": {
